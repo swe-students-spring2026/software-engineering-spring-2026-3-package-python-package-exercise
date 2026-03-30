@@ -6,16 +6,32 @@ https://github.com/nyu-software-engineering/python-package-example/blob/main/src
 
 import random
 
-def get():
+def parseJSON():
     """
-    Returns a NBA fact or statistic from the 25-26 season.
+    Parses JSON into dictionaries so facts can be fetched by other functions
     """
+    return
 
-    facts = """
-    
+def getFact():
     """
+    Returns a random fact about the NBA
+    """
+    return
 
-    lines = facts.split("\n")
-    lines = [line for line in lines if line.strip() != ""]  # remove empty lines
-    random_fact = random.choice(lines)
-    return random_fact
+def getDecade(decade):
+    """
+    Returns a random fact about the NBA for the specified decade
+    """
+    return
+
+def getPosition(position):
+    """
+    Returns a random fact about the NBA for the specified position
+    """
+    return
+
+def getTeam(team):
+    """
+    Returns a random fact about the NBA for the specified team
+    """
+    return
