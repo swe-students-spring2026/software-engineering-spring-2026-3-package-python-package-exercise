@@ -14,7 +14,6 @@ def reset_shelter_inventory():
         }
     )
 
-
 def test_adopt_tortoise_returns_tortoise_instance():
     pet = Tortoise.adopt("Mochi")
     assert isinstance(pet, Tortoise)
