@@ -1,0 +1,1204 @@
+{
+  "restaurants": [
+    {
+      "name": "Icca",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/icca"
+    },
+    {
+      "name": "Chambers",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/chambers"
+    },
+    {
+      "name": "Ito",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ito-1201767"
+    },
+    {
+      "name": "Atera",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/atera"
+    },
+    {
+      "name": "Farra",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/farra"
+    },
+    {
+      "name": "Huso",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/huso-1218089"
+    },
+    {
+      "name": "Manhatta",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/manhatta"
+    },
+    {
+      "name": "One White Street",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/one-white-street"
+    },
+    {
+      "name": "Crown Shy",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/crown-shy"
+    },
+    {
+      "name": "Maison Passerelle",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/maison-passerelle"
+    },
+    {
+      "name": "Eulalie",
+      "cuisine": "French",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/eulalie"
+    },
+    {
+      "name": "Saga",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/saga"
+    },
+    {
+      "name": "Lei",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/lei"
+    },
+    {
+      "name": "Bridges",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/bridges-1216261"
+    },
+    {
+      "name": "Dim Sum Go Go",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/dim-sum-go-go"
+    },
+    {
+      "name": "Yamada",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/yamada"
+    },
+    {
+      "name": "La Mercerie",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/la-mercerie"
+    },
+    {
+      "name": "Le Coucou",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-coucou"
+    },
+    {
+      "name": "Muku",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/muku"
+    },
+    {
+      "name": "L’abeille à Côté",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/l-abeille-a-cote"
+    },
+    {
+      "name": "L’Abeille",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/l%E2%80%99abeille"
+    },
+    {
+      "name": "Corima",
+      "cuisine": "Mexican",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/corima"
+    },
+    {
+      "name": "Shabushabu Mayumon",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/shabushabu-mayumon"
+    },
+    {
+      "name": "Thai Diner",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/thai-diner"
+    },
+    {
+      "name": "Cervo’s",
+      "cuisine": "Spanish",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cervo-s"
+    },
+    {
+      "name": "Potluck Club",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/potluck-club"
+    },
+    {
+      "name": "Altro Paradiso",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cafe-altro-paradiso"
+    },
+    {
+      "name": "Comal",
+      "cuisine": "Mexican",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/comal-1242778"
+    },
+    {
+      "name": "Tolo",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/tolo"
+    },
+    {
+      "name": "The River Café",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/the-river-cafe"
+    },
+    {
+      "name": "Raoul's",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/raoul-s"
+    },
+    {
+      "name": "Pinch Chinese",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/pinch-chinese"
+    },
+    {
+      "name": "César",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cesar"
+    },
+    {
+      "name": "Sushi Ikumi",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sushi-ikumi"
+    },
+    {
+      "name": "Torrisi",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/torrisi"
+    },
+    {
+      "name": "Forsythia",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/forsythia"
+    },
+    {
+      "name": "Russ & Daughters Cafe",
+      "cuisine": "American",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/russ-daughters-cafe"
+    },
+    {
+      "name": "The Musket Room",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-musket-room"
+    },
+    {
+      "name": "Estela",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/estela"
+    },
+    {
+      "name": "Torien",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/torien"
+    },
+    {
+      "name": "Carbone",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/carbone"
+    },
+    {
+      "name": "Ernesto's",
+      "cuisine": "Spanish",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ernesto-s"
+    },
+    {
+      "name": "Inga's Bar",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/inga-s-bar"
+    },
+    {
+      "name": "MayRee",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/mayree"
+    },
+    {
+      "name": "Atla",
+      "cuisine": "Mexican",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/atla"
+    },
+    {
+      "name": "Nami Nori",
+      "cuisine": "Japanese",
+      "price": "$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/nami-nori"
+    },
+    {
+      "name": "Yoshino",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/yoshino-1185037"
+    },
+    {
+      "name": "63 Clinton",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/63-clinton"
+    },
+    {
+      "name": "The Commerce Inn",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-commerce-inn"
+    },
+    {
+      "name": "Sushi Nakazawa New York",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sushi-nakazawa"
+    },
+    {
+      "name": "Ivan Ramen",
+      "cuisine": "Japanese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ivan-ramen"
+    },
+    {
+      "name": "Le Gigot",
+      "cuisine": "French",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-gigot"
+    },
+    {
+      "name": "Family Meal at Blue Hill",
+      "cuisine": "American",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/blue-hill"
+    },
+    {
+      "name": "I Sodi",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/i-sodi"
+    },
+    {
+      "name": "Red Paper Clip",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/red-paper-clip"
+    },
+    {
+      "name": "Via Carota",
+      "cuisine": "Italian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/via-carota"
+    },
+    {
+      "name": "Secchu Yokota",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/secchu-yokota"
+    },
+    {
+      "name": "Loring Place",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/loring-place"
+    },
+    {
+      "name": "Frevo",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/frevo"
+    },
+    {
+      "name": "CheLi",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cheli"
+    },
+    {
+      "name": "MáLà Project",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/mala-project"
+    },
+    {
+      "name": "Nudibranch",
+      "cuisine": "Contemporary",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/nudibranch"
+    },
+    {
+      "name": "Moody Tongue Sushi",
+      "cuisine": "Sushi",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/moody-tongue-sushi"
+    },
+    {
+      "name": "Ruffian",
+      "cuisine": "Contemporary",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ruffian"
+    },
+    {
+      "name": "Sobaya",
+      "cuisine": "Japanese",
+      "price": "$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/soba-ya"
+    },
+    {
+      "name": "Claud",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/claud"
+    },
+    {
+      "name": "The Office of Mr. Moto",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-office-at-mr-moto"
+    },
+    {
+      "name": "Bar Miller",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/bar-miller"
+    },
+    {
+      "name": "Tsukimi",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/tsukimi"
+    },
+    {
+      "name": "Pranakhon",
+      "cuisine": "Thai",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/pranakhon"
+    },
+    {
+      "name": "Rosella",
+      "cuisine": "Japanese",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/rosella"
+    },
+    {
+      "name": "HAGS",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/hags"
+    },
+    {
+      "name": "Kanoyama",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/kanoyama"
+    },
+    {
+      "name": "Bartolo",
+      "cuisine": "Spanish",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/bartolo"
+    },
+    {
+      "name": "Soothr",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/soothr"
+    },
+    {
+      "name": "Le B",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-b-1210894"
+    },
+    {
+      "name": "Don Angie",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/don-angie"
+    },
+    {
+      "name": "Kosaka",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/kosaka"
+    },
+    {
+      "name": "Bangkok Supper Club",
+      "cuisine": "Thai",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/bangkok-supper-club"
+    },
+    {
+      "name": "The Dining Room at The Guesthouse",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-dining-room-at-the-guesthouse"
+    },
+    {
+      "name": "La Vara",
+      "cuisine": "Spanish",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/la-vara"
+    },
+    {
+      "name": "Casa Mono",
+      "cuisine": "Spanish",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/casa-mono"
+    },
+    {
+      "name": "Portale",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/portale"
+    },
+    {
+      "name": "Carlotto",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/carlotto"
+    },
+    {
+      "name": "Gramercy Tavern",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/gramercy-tavern"
+    },
+    {
+      "name": "Rezdôra",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/rezdora-osteria-emiliana"
+    },
+    {
+      "name": "Noda",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/noda"
+    },
+    {
+      "name": "odo",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/odo"
+    },
+    {
+      "name": "Massara",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/massara"
+    },
+    {
+      "name": "Cosme",
+      "cuisine": "Mexican",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cosme"
+    },
+    {
+      "name": "La Devozione: The Oval",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/la-devozione-the-oval"
+    },
+    {
+      "name": "Untable",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/untable"
+    },
+    {
+      "name": "Noz 17",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/noz17"
+    },
+    {
+      "name": "Novitá",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/novita"
+    },
+    {
+      "name": "Shota Omakase",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/shota-omakase"
+    },
+    {
+      "name": "Sunday in Brooklyn",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/sunday-in-brooklyn"
+    },
+    {
+      "name": "Eleven Madison Park",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/eleven-madison-park"
+    },
+    {
+      "name": "Glin Thai Bistro",
+      "cuisine": "Thai",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/glin-thai-bistro"
+    },
+    {
+      "name": "Francie",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/francie"
+    },
+    {
+      "name": "Il Fiorista",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/il-fiorista"
+    },
+    {
+      "name": "Café Kestrel",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/cafe-kestrel"
+    },
+    {
+      "name": "Ulivo",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ulivo"
+    },
+    {
+      "name": "Red Hook Tavern",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/red-hook-tavern"
+    },
+    {
+      "name": "Hungry Thirsty",
+      "cuisine": "Thai",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/hungry-thirsty"
+    },
+    {
+      "name": "Markette",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/markette"
+    },
+    {
+      "name": "Sailor",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/sailor"
+    },
+    {
+      "name": "Norma Gastronomia Siciliana",
+      "cuisine": "Italian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/norma-gastronomia-siciliana"
+    },
+    {
+      "name": "Enso",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/enso-1211186"
+    },
+    {
+      "name": "The Four Horsemen",
+      "cuisine": "American",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/the-four-horsemen"
+    },
+    {
+      "name": "Nōksu",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/noksu"
+    },
+    {
+      "name": "Café Mars",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/cafe-mars"
+    },
+    {
+      "name": "Runner & Stone",
+      "cuisine": "Contemporary",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/runner-stone"
+    },
+    {
+      "name": "Lingo",
+      "cuisine": "Japanese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/lingo"
+    },
+    {
+      "name": "KRU",
+      "cuisine": "Thai",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/kru"
+    },
+    {
+      "name": "Tonchin",
+      "cuisine": "Japanese",
+      "price": "$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/tonchin"
+    },
+    {
+      "name": "Ci Siamo",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ci-siamo"
+    },
+    {
+      "name": "Ai Fiori",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/ai-fiori"
+    },
+    {
+      "name": "Little Alley",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/little-alley"
+    },
+    {
+      "name": "Peak",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/peak"
+    },
+    {
+      "name": "Sofreh",
+      "cuisine": "Persian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/sofreh"
+    },
+    {
+      "name": "Papa San",
+      "cuisine": "Japanese",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/papa-san"
+    },
+    {
+      "name": "Uzuki",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/uzuki"
+    },
+    {
+      "name": "Madre",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/madre-1185329"
+    },
+    {
+      "name": "Place des Fêtes",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/place-des-fetes"
+    },
+    {
+      "name": "Oxomoco",
+      "cuisine": "Mexican",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/oxomoco"
+    },
+    {
+      "name": "Tempura Matsui",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/tempura-matsui"
+    },
+    {
+      "name": "Peppercorn Station",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/peppercorn-station"
+    },
+    {
+      "name": "Szechuan Gourmet",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/szechuan-gourmet"
+    },
+    {
+      "name": "Chef's Table at Brooklyn Fare",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/chef-s-table-at-brooklyn-fare"
+    },
+    {
+      "name": "Taqueria El Chato",
+      "cuisine": "Mexican",
+      "price": "$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/taqueria-el-chato"
+    },
+    {
+      "name": "Alta Calidad",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/alta-calidad"
+    },
+    {
+      "name": "Sushi Sho",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sushi-sho-1213976"
+    },
+    {
+      "name": "Wenwen",
+      "cuisine": "Taiwanese",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/wenwen"
+    },
+    {
+      "name": "Gabriel Kreuther",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/gabriel-kreuther"
+    },
+    {
+      "name": "Le Pavillon",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-pavillon-1192744"
+    },
+    {
+      "name": "Fausto",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/fausto"
+    },
+    {
+      "name": "Sushi Yasuda",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sushi-yasuda"
+    },
+    {
+      "name": "Jōji",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/joji"
+    },
+    {
+      "name": "Izakaya Futago",
+      "cuisine": "Japanese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/soba-totto"
+    },
+    {
+      "name": "Ammazzacaffè",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/ammazzacaffe"
+    },
+    {
+      "name": "Win Son",
+      "cuisine": "Chinese",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/win-son"
+    },
+    {
+      "name": "Fasano",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/fasano-1210236"
+    },
+    {
+      "name": "Casa Enrique",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/casa-enrique"
+    },
+    {
+      "name": "Hupo",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/hupo"
+    },
+    {
+      "name": "Runner Up",
+      "cuisine": "American",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/runner-up"
+    },
+    {
+      "name": "Jupiter",
+      "cuisine": "Italian",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jupiter"
+    },
+    {
+      "name": "Kung Fu Little Steamed Buns Ramen",
+      "cuisine": "Chinese",
+      "price": "$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/kung-fu-little-steamed-buns-ramen"
+    },
+    {
+      "name": "Le Rock",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-rock"
+    },
+    {
+      "name": "The Grill",
+      "cuisine": "American",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-grill"
+    },
+    {
+      "name": "Le Jardinier New York",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-jardinier"
+    },
+    {
+      "name": "Chalong",
+      "cuisine": "Thai",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/chalong"
+    },
+    {
+      "name": "Lobster Club",
+      "cuisine": "Japanese",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/lobster-club"
+    },
+    {
+      "name": "LORE",
+      "cuisine": "Contemporary",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/lore"
+    },
+    {
+      "name": "The Modern",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-modern"
+    },
+    {
+      "name": "Caviar Russe",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/caviar-russe"
+    },
+    {
+      "name": "Benoit",
+      "cuisine": "French",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/benoit"
+    },
+    {
+      "name": "YingTao",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/yingtao"
+    },
+    {
+      "name": "Four Twenty Five",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/four-twenty-five"
+    },
+    {
+      "name": "Chavela’s",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/chavela-s"
+    },
+    {
+      "name": "Sobre Masa",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/sobre-masa"
+    },
+    {
+      "name": "Per Se",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se"
+    },
+    {
+      "name": "Le Veau d'Or",
+      "cuisine": "French",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-veau-d-or"
+    },
+    {
+      "name": "Masa",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/masa"
+    },
+    {
+      "name": "Jean-Georges",
+      "cuisine": "Contemporary",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jean-georges"
+    },
+    {
+      "name": "Café Boulud",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cafe-boulud"
+    },
+    {
+      "name": "Vert Frais",
+      "cuisine": "Japanese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/long-island-city/restaurant/vert-frais"
+    },
+    {
+      "name": "JoJo",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jojo"
+    },
+    {
+      "name": "Daniel",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/daniel"
+    },
+    {
+      "name": "The Leopard at Des Artistes",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/the-leopard-at-des-artistes"
+    },
+    {
+      "name": "El Fish Marisqueria",
+      "cuisine": "Mexican",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/el-fish-marisqueria"
+    },
+    {
+      "name": "Cafe Commerce",
+      "cuisine": "American",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cafe-commerce"
+    },
+    {
+      "name": "Tong",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/tong"
+    },
+    {
+      "name": "Risbo",
+      "cuisine": "American",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/risbo"
+    },
+    {
+      "name": "Persepolis",
+      "cuisine": "Persian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/persepolis"
+    },
+    {
+      "name": "Chez Fifi",
+      "cuisine": "French",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/chez-fifi-1212832"
+    },
+    {
+      "name": "Gordo's Cantina",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/gordo-s-cantina"
+    },
+    {
+      "name": "J.G. Melon",
+      "cuisine": "American",
+      "price": "$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/j-g-melon"
+    },
+    {
+      "name": "Orsay",
+      "cuisine": "French",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/orsay"
+    },
+    {
+      "name": "Sushi Akira",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sushi-akira-1241412"
+    },
+    {
+      "name": "Sempre Oggi",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sempre-oggi"
+    },
+    {
+      "name": "Sushi Noz",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/sushi-noz"
+    },
+    {
+      "name": "Covacha",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/covacha"
+    },
+    {
+      "name": "Chuan Tian Xia",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/chuan-tian-xia"
+    },
+    {
+      "name": "Olmo",
+      "cuisine": "Mexican",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/olmo-1244242"
+    },
+    {
+      "name": "Rolo's",
+      "cuisine": "American",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/rolo-s"
+    },
+    {
+      "name": "East Harbor Seafood Palace",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/east-harbor-seafood-palace"
+    },
+    {
+      "name": "il Gigante",
+      "cuisine": "Italian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/il-gigante-1218340"
+    },
+    {
+      "name": "Enoteca Maria",
+      "cuisine": "Italian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/staten-island/restaurant/enoteca-maria"
+    },
+    {
+      "name": "Zaab Zaab",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/zaab-zaab"
+    },
+    {
+      "name": "SaRanRom Thai",
+      "cuisine": "Thai",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/saranrom-thai"
+    },
+    {
+      "name": "Barawine",
+      "cuisine": "Contemporary",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/barawine"
+    },
+    {
+      "name": "Neta Shari",
+      "cuisine": "Japanese",
+      "price": "$$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/neta-shari"
+    },
+    {
+      "name": "Oso",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/oso"
+    },
+    {
+      "name": "Asian Jewels",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/asian-jewels"
+    },
+    {
+      "name": "Jiang Nan",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/jiang-nan"
+    },
+    {
+      "name": "Alley 41",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/alley-41"
+    },
+    {
+      "name": "Tra Di Noi",
+      "cuisine": "Italian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/bronx/restaurant/tra-di-noi"
+    },
+    {
+      "name": "Legend of Taste",
+      "cuisine": "Chinese",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/queens/restaurant/legend-of-taste"
+    },
+    {
+      "name": "Tobalá",
+      "cuisine": "Mexican",
+      "price": "$$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/bronx/restaurant/tobala"
+    },
+    {
+      "name": "Maria Restaurant",
+      "cuisine": "Italian",
+      "price": "$$",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-rochelle/restaurant/maria-restaurant"
+    }
+  ]
+}
